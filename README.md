@@ -6,7 +6,7 @@
 Tuned to give quick answers on a 4-core, CPU-only PC. No GPU, no cloud, and your data never leaves your machine.
 
 [![CI](https://github.com/abdelrhman-idriss/enterprise-rag-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/abdelrhman-idriss/enterprise-rag-assistant/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![Ollama](https://img.shields.io/badge/LLM-Ollama-black)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -70,7 +70,7 @@ flowchart LR
 
 ### Prerequisites
 
-- Python 3.9+
+- Python 3.11+
 - [Ollama](https://ollama.com/download) running locally
 
 ### Install
@@ -134,7 +134,7 @@ All settings are constants at the top of [`rag.py`](rag.py).
 │   └── test_rag.py      # unit tests (no Ollama needed)
 ├── requirements.txt
 ├── pyproject.toml       # project metadata, pytest and ruff config
-└── .github/workflows/   # CI: lint + tests on Python 3.9 / 3.11 / 3.13
+└── .github/workflows/   # CI: lint + tests on Python 3.11 / 3.12 / 3.13
 ```
 
 ## Development
